@@ -1,13 +1,13 @@
-# CST8917 Final Project — Expense Approval Workflow
+# CST8917 Final Project - Expense Approval Workflow
 
 ## Name: Jigar Patel  
 ## Student Number: pate1595  
-## Course: CST8917 — Serverless Applications  
+## Course: CST8917 - Serverless Applications  
 ## Date: 16th  April 2026  
 
 ---
 
-# Version A — Durable Functions Summary
+# Version A - Durable Functions Summary
 
 ## Description
 Version A of the project was implemented using Azure Durable Functions. This approach follows a code-first orchestration model where the workflow logic is written using an orchestrator function and multiple activity functions. The system processes expense requests, validates input, applies business rules, and handles manager approval using the Human Interaction pattern.
@@ -27,7 +27,7 @@ Version A of the project was implemented using Azure Durable Functions. This app
 
 ---
 
-# Version B — Logic Apps Summary
+# Version B - Logic Apps Summary
 
 ## Description
 Version B was implemented using Azure Logic Apps and Service Bus. This approach uses a visual workflow to process expense requests. The Logic App receives messages from a Service Bus queue, processes them using conditions and delay actions, and sends results to a Service Bus topic and email notifications.
