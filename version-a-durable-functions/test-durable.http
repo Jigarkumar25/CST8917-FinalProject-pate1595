@@ -1,0 +1,57 @@
+### 1. Valid expense under $100
+POST http://localhost:7071/api/orchestrators/ExpenseApprovalOrchestrator
+Content-Type: application/json
+
+{
+  "employee_name": "Jigar Patel",
+  "employee_email": "jigar@example.com",
+  "amount": 75,
+  "category": "travel",
+  "description": "Taxi fare",
+  "manager_email": "manager@example.com"
+}
+
+### 2. Valid expense >= $100
+POST http://localhost:7071/api/orchestrators/ExpenseApprovalOrchestrator
+Content-Type: application/json
+
+{
+  "employee_name": "Jigar Patel",
+  "employee_email": "jigar@example.com",
+  "amount": 250,
+  "category": "software",
+  "description": "Software purchase",
+  "manager_email": "manager@example.com"
+}
+
+### 3. Missing required field
+POST http://localhost:7071/api/orchestrators/ExpenseApprovalOrchestrator
+Content-Type: application/json
+
+{
+  "employee_name": "Jigar Patel",
+  "employee_email": "jigar@example.com",
+  "amount": 250,
+  "category": "software",
+  "manager_email": "manager@example.com"
+}
+
+### 4. Invalid category
+POST http://localhost:7071/api/orchestrators/ExpenseApprovalOrchestrator
+Content-Type: application/json
+
+{
+  "employee_name": "Jigar Patel",
+  "employee_email": "jigar@example.com",
+  "amount": 120,
+  "category": "gaming",
+  "description": "Game subscription",
+  "manager_email": "manager@example.com"
+}
+### 5. Manager approves expense
+POST http://localhost:7071/api/approve/f04472dc5a0546ad8fd89bd3babb54f3
+Content-Type: application/json
+
+{
+  "decision": "rejected"
+}
